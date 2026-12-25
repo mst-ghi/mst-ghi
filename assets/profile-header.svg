@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Mostafa Gholami — Senior Software Engineer, mst-ghi">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fc72ff"/>
+      <stop offset="48%" stop-color="#9e4dff"/>
+      <stop offset="100%" stop-color="#4c82fb"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d0e12"/>
+      <stop offset="100%" stop-color="#0a0b0d"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fc72ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#fc72ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#4c82fb" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#4c82fb" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="320" rx="18"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <rect width="1200" height="320" fill="url(#grid)"/>
+    <circle cx="1030" cy="40" r="300" fill="url(#glowA)"/>
+    <circle cx="200" cy="330" r="280" fill="url(#glowB)"/>
+
+    <!-- Top accent rule -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#brand)"/>
+
+    <!-- Eyebrow -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="2.2">
+      <circle cx="56" cy="58" r="4" fill="#4ade80"/>
+      <text x="72" y="62" fill="#9b9eab">OPEN TO OPPORTUNITIES</text>
+      <text x="56" y="96" fill="#6b6e7d">// engineer profile · isfahan, ir · remote</text>
+    </g>
+
+    <!-- Name -->
+    <text x="52" y="180" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-2" fill="#f5f6fc">Mostafa Gholami</text>
+
+    <!-- Role -->
+    <text x="56" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" fill="url(#brand)">Senior Software Engineer</text>
+    <text x="56" y="256" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#9b9eab">Scalable backends · Turborepo monorepos · AI-assisted delivery</text>
+
+    <!-- Right-hand spec card -->
+    <g transform="translate(856, 48)">
+      <rect x="0" y="0" width="290" height="224" rx="14" fill="#ffffff" fill-opacity="0.03" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6b6e7d">$ whoami --verbose</text>
+      <line x1="20" y1="44" x2="270" y2="44" stroke="#ffffff" stroke-opacity="0.08"/>
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+        <text x="20" y="72" fill="#9b9eab">handle</text><text x="270" y="72" text-anchor="end" fill="#fc72ff">@mst-ghi</text>
+        <text x="20" y="100" fill="#9b9eab">experience</text><text x="270" y="100" text-anchor="end" fill="#f5f6fc">9+ years</text>
+        <text x="20" y="128" fill="#9b9eab">shipped</text><text x="270" y="128" text-anchor="end" fill="#f5f6fc">20+ products</text>
+        <text x="20" y="156" fill="#9b9eab">core</text><text x="270" y="156" text-anchor="end" fill="#f5f6fc">Go · Node · TS</text>
+        <text x="20" y="184" fill="#9b9eab">focus</text><text x="270" y="184" text-anchor="end" fill="#4c82fb">systems &amp; DX</text>
+      </g>
+      <rect x="20" y="202" width="250" height="1" fill="#ffffff" fill-opacity="0.08"/>
+    </g>
+
+    <!-- Footer line -->
+    <line x1="56" y1="288" x2="1144" y2="288" stroke="#ffffff" stroke-opacity="0.07"/>
+    <text x="56" y="307" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6b6e7d">mst-ghi.github.io  ·  github.com/mst-ghi  ·  linkedin.com/in/mst-ghi</text>
+    <text x="1144" y="307" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6b6e7d">build: clean &amp; maintainable</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.08"/>
+</svg>

@@ -1,82 +1,139 @@
-# 👋 Hi, I'm Mostafa Gholami (mst-ghi)
+<div align="center">
 
-![GitHub followers](https://img.shields.io/github/followers/mst-ghi?style=social)
-![Years of Experience](https://img.shields.io/badge/Experience-8%2B%20years-blue)
+<img src="assets/profile-header.svg" alt="Mostafa Gholami — Senior Software Engineer" width="100%" />
 
-> Senior Full-Stack Developer | Frontend Focus | Scalable Systems & Monorepos
+<br />
 
-## 🚀 About Me
+<a href="https://mst-ghi.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-9e4dff?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Portfolio"></a>
+<a href="https://mst-ghi.github.io/Mostafa-Gholami-CV-EN.pdf"><img src="https://img.shields.io/badge/CV-English-fc72ff?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume EN"></a>
+<a href="https://mst-ghi.github.io/Mostafa-Gholami-CV-FA.pdf"><img src="https://img.shields.io/badge/CV-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-fc72ff?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume FA"></a>
+<a href="https://www.linkedin.com/in/mst-ghi/"><img src="https://img.shields.io/badge/LinkedIn-mst--ghi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://t.me/mostafa_ghi"><img src="https://img.shields.io/badge/Telegram-@mostafa_ghi-26A5C2?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+<a href="mailto:mostafagholamidev@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 
-I'm a software engineer with **9+ years** of experience building scalable web applications. I specialize in **Node.js (NestJS)** and **Golang (Gin)** on the backend, paired with **React/Next.js** on the frontend — with a strong focus on clean code, feature-driven design, and maintainable systems.
+</div>
 
-For the past four years, I've been deeply focused on **NestJS + Next.js** stacks, **Turborepo monorepos**, shared component libraries, and **microservices architecture** (Kafka, Redis, socket programming). I'm now actively expanding into **Golang** for high-performance, concurrent backend services using the **Gin framework**.
+<br />
 
-I've built and maintained multi-tenant platforms, real-time dashboards, and high-performance aggregators used by thousands.
+> **Status:** 🟢 Open to full-time roles, freelance projects & collaborations · Isfahan, Iran · Remote-friendly
+
+I design and ship scalable web platforms from architecture to production — **Go & Node.js backends**, **Turborepo monorepos**, and **spec-first, AI-assisted delivery**. 9+ years across startups and established teams, from Kafka microservices to real-time multi-tenant products.
+
+## 01 / By the numbers
+
+| **9+** Years shipping | **20+** Products delivered | **10+** Teams & companies | **5 apps / 12 libs** One monorepo |
+| :---: | :---: | :---: | :---: |
+| Laravel → NestJS → Go | Startups to enterprises | End-to-end ownership | Avid Advice / AvidBizz |
+
+*Numbers reflect my [portfolio](https://mst-ghi.github.io/) and [CV](https://mst-ghi.github.io/Mostafa-Gholami-CV-EN.pdf).*
+
+## 02 / What I build
+
+| ⚙️ Backends & Systems | 🧩 Frontends & Monorepos | 🤖 AI-Assisted Delivery |
+| :--- | :--- | :--- |
+| Go (Gin) & Node.js (NestJS) services with OpenAPI/Swagger, Redis caching, queues, Kafka & OpenTelemetry. PostgreSQL/MongoDB with Atlas migrations and type-safe SQL via Bob. | React, Next.js & Vite apps in Turborepo with shared UI libraries, Atomic Design, Mantine/Tailwind, Zustand & React Query. Real-time features with Socket.IO. | Spec-first workflows with Claude, Cursor, Codex & OpenCode, GitHub Spec-Kit, and a living knowledge base that keeps agents grounded. |
+
+## 03 / Selected systems
+
+| System | What it does | Stack |
+| :--- | :--- | :--- |
+| [**AllinGo**](https://allingo.vn/) | Multi-app aggregator comparing ride, delivery & food options in one place ([admin](https://admin.allingo.vn/) · [business](https://business.allingo.vn/)) | Go (Gin), Atlas, Bob, OpenTelemetry, Redis, Next.js, Vite, Turborepo |
+| [**AvidBizz**](https://avidbizz.com/) | Multi-tenant social & commerce platform with store, chat, online classes & site builder ([seller](https://seller.avidbizz.com)) | NestJS, Next.js, Turborepo, Mantine, microservices |
+| [**Khanesarmaye ERP**](https://erp.khanesarmaye.com/) | ERP dashboard for landing pages, registrations & real-time analytics | React, Next.js, real-time analytics |
+| [**Karizor**](https://karizor.com/) | Digital brand boards: 8 microservices + Android players & ad scheduling panel | NestJS, Lumen, Kafka, microservices |
+| **Alert.ir — Fire Fighting System** | IoT fire-safety & emergency monitoring with real-time alerts | NestJS, Lumen, Kafka, Redis, Vue.js |
+| **Telebourse — Capital Market** | Stock-market data aggregation and financial charting | NestJS, Lumen, Nuxt.js, web scraping |
+
+<details>
+<summary><b>More shipped work</b> — 20+ products from fintech to e-commerce</summary>
+
+| Project | Description |
+| :--- | :--- |
+| [Material & Goods Supply](https://biz.tamuk.ir/) | B2B social network with admin, provider, web & mobile apps (NestJS, Next.js, Nuxt.js, Redis) |
+| [Sadeghi Customs](https://sadeghicustoms.ir/) | Auto-detailing management dashboard (NestJS, Angular) |
+| **Gym & Athlete Management** | Sports, nutrition & athlete programs (NestJS, Next.js) |
+| [Online Coffee Shop](https://cafimafi.com/) | Coffee & equipment store (Laravel, Nuxt.js) |
+| [Online Flower Shop](https://argegol.com/) | Flower & gardening store with vendor and admin panels (Laravel, Nuxt.js) |
+| [Gamely Landing](https://youtu.be/KiarzuhU7n0) | Responsive Next.js + Mantine landing UI |
+
+</details>
+
+## 04 / Open source & starters
+
+| Repo | What's inside |
+| :--- | :--- |
+| [mst-ghi/nodejs-projects](https://github.com/mst-ghi/nodejs-projects) | Node.js backend projects & reusable libraries (NestJS, Swagger, Prisma, TypeScript) |
+| [mst-ghi/react-projects](https://github.com/mst-ghi/react-projects) | React & Next.js projects and shared UI libraries (TypeScript, Mantine) |
+| [mst-ghi/nestjs-nextjs-starter](https://github.com/mst-ghi/nestjs-nextjs-starter) ⭐ | NestJS + Next.js + PostgreSQL + Tailwind + DaisyUI starter |
+| [mst-ghi/nestjs-sockedis](https://github.com/mst-ghi/nestjs-sockedis) ⭐ | NestJS WebSockets backed by Redis |
+| [mst-ghi/laravel-api-ddd-starter](https://github.com/mst-ghi/laravel-api-ddd-starter) | DDD-oriented Laravel API starter |
+
+## 05 / Focus now
+
+- **Production Go services** — Gin, OpenAPI contracts, OpenTelemetry, Atlas migrations & type-safe SQL with Bob.
+- **Monorepo architecture & DX** — Turborepo pipelines, shared design systems, CI/CD and code quality gates.
+- **Spec-first AI workflows** — turning written contracts into maintainable code with Claude, Codex and Spec-Kit.
+
+<details>
+<summary><b>06 / Full toolkit</b> — click to expand</summary>
+
+**Backend & data**
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Gin](https://img.shields.io/badge/Gin-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![TypeORM](https://img.shields.io/badge/TypeORM-262627?style=flat-square&logo=typeorm&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socket.io&logoColor=white)
+![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat-square&logo=opentelemetry&logoColor=white)
+
+**Frontend & mobile**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Mantine](https://img.shields.io/badge/Mantine-339AF0?style=flat-square&logo=mantine&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=zustand&logoColor=white)
+
+**Architecture & workflow**
+![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-9e4dff?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-1E1E1E?style=flat-square&logo=cursor&logoColor=white)
+![OpenCode](https://img.shields.io/badge/OpenCode-fc72ff?style=flat-square)
+![Spec--Kit](https://img.shields.io/badge/GitHub_Spec--Kit-24292f?style=flat-square&logo=github&logoColor=white)
+
+</details>
+
+<details>
+<summary><b>07 / How I work</b> — engineering principles</summary>
+
+- **End-to-end ownership:** architecture, implementation, deployment and the trade-off write-ups that go with them.
+- **Spec before code:** written contracts with Spec-Kit and AI agents, then review-driven iteration.
+- **Maintainable by default:** clean architecture, feature-driven design, type safety and CI quality gates.
+- **DX as a feature:** monorepo tooling, shared libraries and documentation that unblock the whole team.
+- **Human side:** clear technical communication, mentoring, and raising the bar with product & design.
+
+</details>
+
+## 08 / Get in touch
+
+**Email:** [mostafagholamidev@gmail.com](mailto:mostafagholamidev@gmail.com) · **Phone:** [+98 936 589 5522](tel:+989365895522)
+
+[Portfolio](https://mst-ghi.github.io/) · [CV (EN)](https://mst-ghi.github.io/Mostafa-Gholami-CV-EN.pdf) · [CV (FA)](https://mst-ghi.github.io/Mostafa-Gholami-CV-FA.pdf) · [LinkedIn](https://www.linkedin.com/in/mst-ghi/) · [Telegram](https://t.me/mostafa_ghi)
 
 ---
 
-## 🛠️ Tech Stack
-
-### Backend
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?logo=nestjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white)
-![Go](https://img.shields.io/badge/-Go-00ADD8?logo=go&logoColor=white)
-![Gin](https://img.shields.io/badge/-Gin-00ADD8?logo=go&logoColor=white)
-![PHP](https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white)
-![Kafka](https://img.shields.io/badge/-Kafka-231F20?logo=apache-kafka&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?logo=redis&logoColor=white)
-![TypeORM](https://img.shields.io/badge/-TypeORM-262627?logo=typeorm&logoColor=white)
-![Prisma](https://img.shields.io/badge/-Prisma-2D3748?logo=prisma&logoColor=white)
-
-### Frontend
-![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?logo=next.js&logoColor=white)
-![Vue](https://img.shields.io/badge/-Vue-4FC08D?logo=vue.js&logoColor=white)
-![Nuxt](https://img.shields.io/badge/-Nuxt-00DC82?logo=nuxt.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind-06B6D4?logo=tailwindcss&logoColor=white)
-![MUI](https://img.shields.io/badge/-MUI-007FFF?logo=mui&logoColor=white)
-![Mantine](https://img.shields.io/badge/-Mantine-339AF0?logo=mantine&logoColor=white)
-![Ant Design](https://img.shields.io/badge/-Ant%20Design-0170FE?logo=antdesign&logoColor=white)
-![Zustand](https://img.shields.io/badge/-Zustand-443E38?logo=zustand&logoColor=white)
-
-### Architecture & Tools
-![Turborepo](https://img.shields.io/badge/-Turborepo-EF4444?logo=turborepo&logoColor=white)
-![Monorepo](https://img.shields.io/badge/-Monorepo-3E6B6B)
-![Microservices](https://img.shields.io/badge/-Microservices-FF6B6B)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?logo=github-actions&logoColor=white)
-
----
-
-## 📌 Featured Projects
-
-| Project | Tech Stack |
-|---------|------------|
-| [**AllinGo**](https://allingo.vn/) – Aggregator Platform | Next.js, React (Vite), MUI, Tailwind, Zustand |
-| [**AvidBizz**](https://avidbizz.com/) – Multi-tenant Business Platform | NestJS, Next.js, Turborepo, Mantine, Kafka |
-| [**Digital Brand Boards**](https://alert.ir/) – IoT Billboard System | NestJS, Lumen, Kafka, Microservices (8 services) |
-| [**Khanesarmaye ERP**](https://erp.khanesarmaye.com) – Analytics Dashboard | Next.js, React Query, Ant Design |
-
-> 🔗 **More projects** – see my pinned repos below or check my [full portfolio](https://github.com/mst-ghi?tab=repositories)
-
----
-
-## 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mst-ghi/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5C2?logo=telegram&logoColor=white)](https://t.me/@mostafa_ghi)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mostafagholamidev@gmail.com) <!-- Replace with real email -->
-
----
-
-## 🧠 What I'm Currently Working On
-
-- Building a **Turborepo-based monorepo** for a ride/delivery aggregator (AllinGo)
-- Exploring **Golang + Gin** for high-performance microservices
-- Writing shared UI component libraries with **Atomic Design** and **Storybook**
-
----
-
-⭐ **Fun fact:** I've built systems that handle real-time socket connections for thousands of concurrent users — and I still get excited about a well-designed `useQuery` hook.
+<div align="center">
+  <sub>Built to match <a href="https://mst-ghi.github.io/">mst-ghi.github.io</a> · © 2026 Mostafa Gholami</sub>
+</div>
