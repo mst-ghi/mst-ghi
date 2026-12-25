@@ -21,7 +21,7 @@ I design and ship scalable web platforms from architecture to production — **G
 
 ## 01 / By the numbers
 
-| **9+** Years shipping | **20+** Products delivered | **10+** Teams & companies | **5 apps / 12 libs** One monorepo |
+| **9+** Years shipping | **21+** Products delivered | **11+** Teams & companies | **5 apps / 12 libs** One monorepo |
 | :---: | :---: | :---: | :---: |
 | Laravel → NestJS → Go | Startups to enterprises | End-to-end ownership | Avid Advice / AvidBizz |
 
@@ -31,12 +31,13 @@ I design and ship scalable web platforms from architecture to production — **G
 
 | ⚙️ Backends & Systems | 🧩 Frontends & Monorepos | 🤖 AI-Assisted Delivery |
 | :--- | :--- | :--- |
-| Go (Gin) & Node.js (NestJS) services with OpenAPI/Swagger, Redis caching, queues, Kafka & OpenTelemetry. PostgreSQL/MongoDB with Atlas migrations and type-safe SQL via Bob. | React, Next.js & Vite apps in Turborepo with shared UI libraries, Atomic Design, Mantine/Tailwind, Zustand & React Query. Real-time features with Socket.IO. | Spec-first workflows with Claude, Cursor, Codex & OpenCode, GitHub Spec-Kit, and a living knowledge base that keeps agents grounded. |
+| Go (Gin, GORM) & Node.js (NestJS) services with OpenAPI/Swagger, Redis caching, queues, Kafka & OpenTelemetry. PostgreSQL/MongoDB with Atlas migrations and type-safe SQL via Bob. | React, Next.js & Vite apps in Turborepo with shared UI libraries, Atomic Design, Mantine/Tailwind, Zustand & React Query. React Native / Expo mobile apps and real-time features with Socket.IO. | Spec-first workflows with Claude, Cursor, Codex & OpenCode, GitHub Spec-Kit, and a living knowledge base that keeps agents grounded. |
 
 ## 03 / Selected systems
 
 | System | What it does | Stack |
 | :--- | :--- | :--- |
+| [**Couple Nest**](https://www.couplenest.net/) | Relationship app: Go API with dual auth and an activity engine, Next.js backoffice with Activity Studio, React Native / Expo app, and Docker-based CI/CD & server operations (May – Oct 2026). [Get the app](https://www.couplenest.net/join/) · [Backoffice](https://backoffice.couplenest.net/signin) | Go (Gin, GORM), PostgreSQL, Next.js, React Native, Expo, Docker, MinIO |
 | [**AllinGo**](https://allingo.vn/) | Multi-app aggregator comparing ride, delivery & food options in one place ([admin](https://admin.allingo.vn/) · [business](https://business.allingo.vn/)) | Go (Gin), Atlas, Bob, OpenTelemetry, Redis, Next.js, Vite, Turborepo |
 | [**AvidBizz**](https://avidbizz.com/) | Multi-tenant social & commerce platform with store, chat, online classes & site builder ([seller](https://seller.avidbizz.com)) | NestJS, Next.js, Turborepo, Mantine, microservices |
 | [**Khanesarmaye ERP**](https://erp.khanesarmaye.com/) | ERP dashboard for landing pages, registrations & real-time analytics | React, Next.js, real-time analytics |
@@ -45,7 +46,7 @@ I design and ship scalable web platforms from architecture to production — **G
 | **Telebourse — Capital Market** | Stock-market data aggregation and financial charting | NestJS, Lumen, Nuxt.js, web scraping |
 
 <details>
-<summary><b>More shipped work</b> — 20+ products from fintech to e-commerce</summary>
+<summary><b>More shipped work</b> — 21+ products from fintech to e-commerce</summary>
 
 | Project | Description |
 | :--- | :--- |
@@ -95,6 +96,7 @@ I design and ship scalable web platforms from architecture to production — **G
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Gin](https://img.shields.io/badge/Gin-00ADD8?style=flat-square&logo=go&logoColor=white)
+![GORM](https://img.shields.io/badge/GORM-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
@@ -113,6 +115,7 @@ I design and ship scalable web platforms from architecture to production — **G
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Expo](https://img.shields.io/badge/Expo-1E1E1E?style=flat-square&logo=expo&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-9FEAF9?style=flat-square&logo=electron&logoColor=black)
@@ -124,6 +127,7 @@ I design and ship scalable web platforms from architecture to production — **G
 ![Turborepo](https://img.shields.io/badge/Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white)
 ![Microservices](https://img.shields.io/badge/Microservices-9e4dff?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=flat-square&logo=minio&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
 ![Cursor](https://img.shields.io/badge/Cursor-1E1E1E?style=flat-square&logo=cursor&logoColor=white)
