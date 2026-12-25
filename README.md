@@ -60,6 +60,18 @@ I design and ship scalable web platforms from architecture to production — **G
 
 ## 04 / Open source & starters
 
+### Apps & tools
+
+| Project | What it does |
+| :--- | :--- |
+| [**co-learn**](https://github.com/mst-ghi/co-learn) | Offline-first native desktop course player — Rust + Rune + SQLite, subtitles, timestamped notes & signed auto-updates ([releases](https://github.com/mst-ghi/co-learn/releases/latest)) |
+| [**Dipi · دیپی**](https://github.com/Dipi-App/app) | Offline Persian work & payment ledger on the Jalali calendar — Flutter Android app with [website](https://dipi-app.github.io/), [APK](https://github.com/Dipi-App/app/releases/latest/download/dipi.apk) & [MIT license](https://github.com/Dipi-App/app/blob/main/LICENSE), now being rewritten in Rust + Rune in [Dipi-App/app-rune](https://github.com/Dipi-App/app-rune) |
+| [**Filmify**](https://github.com/mst-ghi/filmify) | Bilingual (EN/FA) movie discovery & download app for Android, Linux & Windows — Flutter ([releases](https://github.com/mst-ghi/filmify/releases/latest)) |
+| [**Maktabkhooneh Desktop**](https://github.com/mst-ghi/maktabkhooneh-desktop) | RTL Persian Linux desktop client — Electron, TypeScript 7, Vite, AppImage/DEB with auto-update ([releases](https://github.com/mst-ghi/maktabkhooneh-desktop/releases/latest)) |
+| [**opencode-go-prices**](https://github.com/mst-ghi/opencode-go-prices) | GNOME Shell extension surfacing the cheapest OpenCode Go models in the top panel |
+
+### Starters & hubs
+
 | Repo | What's inside |
 | :--- | :--- |
 | [mst-ghi/nodejs-projects](https://github.com/mst-ghi/nodejs-projects) | Node.js backend projects & reusable libraries (NestJS, Swagger, Prisma, TypeScript) |
@@ -79,11 +91,13 @@ I design and ship scalable web platforms from architecture to production — **G
 
 **Backend & data**
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-dea584?style=flat-square&logo=rust&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Gin](https://img.shields.io/badge/Gin-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![TypeORM](https://img.shields.io/badge/TypeORM-262627?style=flat-square&logo=typeorm&logoColor=white)
@@ -99,6 +113,9 @@ I design and ship scalable web platforms from architecture to production — **G
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-9FEAF9?style=flat-square&logo=electron&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Mantine](https://img.shields.io/badge/Mantine-339AF0?style=flat-square&logo=mantine&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=zustand&logoColor=white)
